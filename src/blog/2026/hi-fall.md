@@ -3,7 +3,6 @@ title: Hi Fall
 date: 2026-09-05
 tags: 
     - reading
-    - featured
     - life
 description: Hello fall, dear old friend
 ---
